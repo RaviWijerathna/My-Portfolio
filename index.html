@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ravindi Wijerathna</title>
+    <meta name="description"
+        content="Portfolio of Ravindi Wijerathna, a creative WordPress and Web Developer specializing in custom web solutions.">
+    <!-- Favicon -->
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%23050508'/><text x='50' y='72' font-family='sans-serif' font-size='70' font-weight='bold' fill='%2300f2fe' text-anchor='middle'>R</text></svg>">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@300;400;600;800&display=swap"
+        rel="stylesheet">
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="blob-bg"></div>
+
+    <header class="header" id="header">
+        <div class="container nav-container">
+            <a href="#home" class="logo" style="display:flex; align-items:center;"></a>
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#services" class="nav-link">Services</a></li>
+                    <li><a href="#portfolio" class="nav-link">Projects</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero section">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <p class="greeting">Hello, I'm</p>
+                    <h1 class="hero-title">Ravindi Wijerathna</h1>
+                    <h2 class="hero-subtitle">I'm a <span class="typing-text"></span><span class="cursor">&nbsp;</span>
+                    </h2>
+                    
+                    <div class="hero-cta">
+                        <a href="#portfolio" class="btn btn-primary">View My Work</a>
+                        <a href="https://wa.me/94729442757" target="_blank" class="btn btn-outline">Let's Talk</a>
+                    </div>
+                    <div class="social-links mt-4">
+                        <a href="https://www.linkedin.com/in/ravindi-wijerathna-bb9b08317" class="social-icon"
+                            aria-label="LinkedIn">
+                            <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 448 512"
+                                height="1em" width="1em" xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M100.28 448H7.4V148.9h92.88zM53.79 108.1C24.09 108.1 0 83.5 0 53.8a53.79 53.79 0 0 1 107.58 0c0 29.7-24.1 54.3-53.79 54.3zM447.9 448h-92.68V302.4c0-34.7-.7-79.2-48.29-79.2-48.29 0-55.69 37.7-55.69 76.7V448h-92.78V148.9h89.08v40.8h1.3c12.4-23.5 42.69-48.3 87.88-48.3 94 0 111.28 61.9 111.28 142.3V448z">
+                                </path>
+                            </svg>
+                        </a>
+                        <a href="https://github.com/RaviWijerathna" class="social-icon" aria-label="GitHub">
+                            <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 496 512"
+                                height="1em" width="1em" xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3zm44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z">
+                                </path>
+                            </svg>
+                        </a>
+                        <a href="https://www.facebook.com/share/17u9h1Lufo/?mibextid=wwXIfr" class="social-icon"
+                            aria-label="Facebook">
+                            <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 512 512"
+                                height="1em" width="1em" xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M504 256C504 119 393 8 256 8S8 119 8 256c0 123.78 90.69 226.38 209.25 245V327.69h-63V256h63v-54.64c0-62.15 37-96.48 93.67-96.48 27.14 0 55.52 4.84 55.52 4.84v61h-31.28c-30.8 0-40.41 19.12-40.41 38.73V256h68.78l-11 71.69h-57.78V501C413.31 482.38 504 379.78 504 256z">
+                                </path>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-image-wrapper">
+                    <svg class="hero-triangle-frame" viewBox="0 0 600 700" aria-hidden="true">
+                        <defs>
+                            <linearGradient id="triangle-gradient" x1="70" y1="45" x2="520" y2="640" gradientUnits="userSpaceOnUse">
+                                <stop offset="0" stop-color="#3af4ff"></stop>
+                                <stop offset="0.42" stop-color="#397aff"></stop>
+                                <stop offset="0.74" stop-color="#b34bff"></stop>
+                                <stop offset="1" stop-color="#50efff"></stop>
+                            </linearGradient>
+                            <filter id="triangle-glow" x="-50%" y="-50%" width="200%" height="200%">
+                                <feGaussianBlur stdDeviation="5" result="blur"></feGaussianBlur>
+                                <feMerge>
+                                    <feMergeNode in="blur"></feMergeNode>
+                                    <feMergeNode in="SourceGraphic"></feMergeNode>
+                                </feMerge>
+                            </filter>
+                        </defs>
+                        <g class="triangle-prism" fill="none" stroke="url(#triangle-gradient)" stroke-linejoin="round">
+                            <path class="triangle-glow" d="M300 42 L566 620 L34 620 Z M300 102 L520 580 L80 580 Z M300 42 L300 102 M566 620 L520 580 M34 620 L80 580"></path>
+                            <path class="triangle-outline" d="M300 42 L566 620 L34 620 Z M300 102 L520 580 L80 580 Z M300 42 L300 102 M566 620 L520 580 M34 620 L80 580"></path>
+                            <path class="triangle-highlight" d="M300 42 L566 620 M300 102 L80 580 M34 620 L520 580"></path>
+                        </g>
+                    </svg>
+                    <div class="hero-image-inner">
+                        <img src="profile.png" alt="Ravindi Wijerathna" class="hero-img">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">About Me</h2>
+                    <div class="divider"></div>
+                </div>
+                <div class="about-content">
+                    <div class="about-text glass-card">
+                        <p>I'm a Software Engineer specializing in WordPress development, modern web technologies, and data management, passionate about creating innovative, responsive, and user-friendly digital experiences.</p>
+                        <p>I have hands-on experience with WordPress, Elementor, WooCommerce, HTML, CSS, JavaScript, PHP, React, and Laravel. Alongside web development, I also have skills in Data Entry, Microsoft Excel, Google Sheets, data processing, and document management.</p>
+<p>I enjoy developing custom websites and web applications while ensuring accuracy, efficiency, and attention to detail in data-related tasks. My goal is to deliver reliable digital solutions and high-quality administrative support that meet different business needs.</p>
+<p>I am adaptable, detail-oriented, and always willing to learn new technologies and improve my skills. Whether it's building a modern website, managing data, or handling administrative tasks, I am committed to delivering quality work with professionalism and dedication.</p>
+                        <div class="skills">
+                           
+<h3>Technical Skills</h3>
+<div class="skills-grid">
+    <!-- Web Development -->
+    <div class="skill-item">WordPress</div>
+    <div class="skill-item">Elementor</div>
+    <div class="skill-item">WooCommerce</div>
+    <div class="skill-item">HTML5</div>
+    <div class="skill-item">CSS3</div>
+    <div class="skill-item">JavaScript</div>
+    <div class="skill-item">PHP</div>
+    <div class="skill-item">React.js</div>
+    <div class="skill-item">Laravel</div>
+    <div class="skill-item">Responsive Web Design</div>
+    <div class="skill-item">Website Maintenance</div>
+    <div class="skill-item">SEO</div>
+
+    <!-- Data Entry & Office Skills -->
+    <div class="skill-item">Data Entry</div>
+    <div class="skill-item">Microsoft Excel</div>
+    <div class="skill-item">Google Sheets</div>
+    <div class="skill-item">Data Processing</div>
+    <div class="skill-item">Data Management</div>
+    <div class="skill-item">Document Management</div>
+    <div class="skill-item">Online Research</div>
+
+    <!-- UI/UX & Design -->
+    <div class="skill-item">UI/UX Design</div>
+    <div class="skill-item">Figma</div>
+    <div class="skill-item">Canva</div>
+    <div class="skill-item">Logo Design</div>
+    <div class="skill-item">Professional Branding</div>
+
+    <!-- AI Tools -->
+    <div class="skill-item">ChatGPT</div>
+    <div class="skill-item">Google Gemini</div>
+    <div class="skill-item">Claude AI</div>
+    <div class="skill-item">Google Antigravity</div>
+    <div class="skill-item">AI-Powered Content Creation</div>
+
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-stats glass-card">
+                        <div class="stat">
+                            <span class="stat-number">1+</span>
+                            <span class="stat-text">Years of<br>Experience</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">10+</span>
+                            <span class="stat-text">Projects<br>Completed</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">5+</span>
+                            <span class="stat-text">Happy<br>Clients</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="services section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">My Services</h2>
+                    <div class="divider"></div>
+                </div>
+                <div class="services-grid">
+                    <div class="service-card glass-card">
+                        <div class="service-icon">
+                            <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 512 512"
+                                height="1em" width="1em" xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M464 64H48C21.49 64 0 85.49 0 112v288c0 26.51 21.49 48 48 48h416c26.51 0 48-21.49 48-48V112c0-26.51-21.49-48-48-48zm-6 336H54a6 6 0 0 1-6-6V118a6 6 0 0 1 6-6h404a6 6 0 0 1 6 6v276a6 6 0 0 1-6 6zM128 152c-22.091 0-40 17.909-40 40s17.909 40 40 40 40-17.909 40-40-17.909-40-40-40zM96 352h320v-80l-87.515-87.515c-4.686-4.686-12.284-4.686-16.971 0L192 304l-39.515-39.515c-4.686-4.686-12.284-4.686-16.971 0L96 304v48z">
+                                </path>
+                            </svg>
+                        </div>
+                        <h3>Web Design</h3>
+                        <p>Creating modern, visually appealing, and user-friendly website designs. I focus on responsive layouts, UI/UX principles, and brand consistency to deliver seamless experiences across all devices.</p>
+                    </div>
+                    <div class="service-card glass-card">
+                        <div class="service-icon">
+                            <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 512 512"
+                                height="1em" width="1em" xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M29.61 212.09c0 102.34 94.76 112 112 112h236.42l-58.82-58.81L338 246.52l104.38 104.39L338 455.29l-18.79-18.76 58.82-58.81H141.61c-64.83 0-160-50.68-160-160a125.7 125.7 0 0 1 23.36-74.88l19.53 14.88a101.44 101.44 0 0 0-14.89 54.37zM482.39 300a125.7 125.7 0 0 1-23.36 74.88l-19.53-14.88a101.44 101.44 0 0 0 14.89-54.37c0-102.34-94.76-112-112-112H105.94l58.82 58.81L146 271.21 41.62 166.82 146 62.43l18.79 18.76-58.82 58.81h236.42c64.83 0 160 50.68 160 160z">
+                                </path>
+                            </svg>
+                        </div>
+                        <h3>Web Development</h3>
+                        <p>Building responsive, functional, and high-performance websites using HTML, CSS, JavaScript, PHP, and React. I focus on clean code, smooth functionality, and reliable web solutions tailored to business needs.</p>
+                    </div>
+                    <div class="service-card glass-card">
+                        <div class="service-icon">
+                            <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 640 512"
+                                height="1em" width="1em" xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M528 224H112c-8.8 0-16 7.2-16 16v144c0 8.8 7.2 16 16 16h416c8.8 0 16-7.2 16-16V240c0-8.8-7.2-16-16-16zm-320 96c-17.67 0-32-14.33-32-32s14.33-32 32-32 32 14.33 32 32-14.33 32-32 32zm208-16c0 17.67-14.33 32-32 32h-64c-17.67 0-32-14.33-32-32v-16c0-17.67 14.33-32 32-32h64c17.67 0 32 14.33 32 32v16zM632 96H8c-4.42 0-8 3.58-8 8v16c0 4.42 3.58 8 8 8h624c4.42 0 8-3.58 8-8v-16c0-4.42-3.58-8-8-8zM432 0c-4.42 0-8 3.58-8 8v32h-48V8c0-4.42-3.58-8-8-8H272c-4.42 0-8 3.58-8 8v32h-48V8c0-4.42-3.58-8-8-8H112c-35.35 0-64 28.65-64 64v96c0 35.35 28.65 64 64 64v192c0 35.35 28.65 64 64 64h288c35.35 0 64-28.65 64-64V224c35.35 0 64-28.65 64-64V64c0-35.35-28.65-64-64-64zM240 64h160v32H240V64zm256 384c0 17.64-14.36 32-32 32H176c-17.64 0-32-14.36-32-32V256h352v192zm32-224H112c-17.64 0-32-14.36-32-32v-96c0-17.64 14.36-32 32-32h64v56c0 4.42 3.58 8 8 8h48c4.42 0 8-3.58 8-8v-56h160v56c0 4.42 3.58 8 8 8h48c4.42 0 8-3.58 8-8v-56h64c17.64 0 32 14.36 32 32v96c0 17.64-14.36 32-32 32z">
+                                </path>
+                            </svg>
+                        </div>
+                        <h3>Data Entry & Virtual Assistance</h3>
+                        <p>Providing accurate and efficient data entry, Microsoft Excel and Google Sheets management, online research, and document processing. I focus on accuracy, organization, and timely delivery to help businesses manage their data effectively.</p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Portfolio Section -->
+        <section id="portfolio" class="portfolio section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Projects</h2>
+                    <div class="divider"></div>
+                </div>
+                <div class="portfolio-grid">
+                    <a class="portfolio-item glass-card portfolio-card-link" href="project6.html" aria-label="View DevPulse developer insights dashboard concept">
+                        <div class="portfolio-img">
+                            <img src="images/p6.png" alt="DevPulse developer analytics dashboard concept">
+                            <span class="portfolio-overlay">
+                                <span class="btn btn-primary btn-sm">View Project</span>
+                            </span>
+                        </div>
+                        <div class="portfolio-info">
+                            <h3>Employee Management System</h3>
+                            <p>Laravel</p>
+                        </div>
+                    </a>
+                    <a class="portfolio-item glass-card portfolio-card-link" href="project7.html" aria-label="View Finora personal finance dashboard concept">
+                        <div class="portfolio-img">
+                            <img src="images/p7.png" alt="Finora personal finance dashboard concept">
+                            <span class="portfolio-overlay">
+                                <span class="btn btn-primary btn-sm">View Project</span>
+                            </span>
+                        </div>
+                        <div class="portfolio-info">
+                            <h3>Inventory Management System</h3>
+                            <p>HTML / CSS / JavaScript</p>
+                        </div>
+                    </a>
+                    <a class="portfolio-item glass-card portfolio-card-link" href="project8.html" aria-label="View CareConnect appointment booking concept">
+                        <div class="portfolio-img">
+                            <img src="images/p8.png" alt="CareConnect healthcare appointment booking concept">
+                            <span class="portfolio-overlay">
+                                <span class="btn btn-primary btn-sm">View Project</span>
+                            </span>
+                        </div>
+                        <div class="portfolio-info">
+                            <h3>Spot the Difference Game</h3>
+                            <p>HTML / CSS / JavaScript</p>
+                        </div>
+                    </a>
+                    <div class="portfolio-item glass-card">
+                        <div class="portfolio-img">
+                            <img src="images/p1.png" alt="Project 1">
+                            <div class="portfolio-overlay">
+                                <a href="project1.html" class="btn btn-primary btn-sm">View Project</a>
+                            </div>
+                        </div>
+                        <div class="portfolio-info">
+                            <h3>Tourism Web Site</h3>
+                            <p>WordPress / Elementor / Fluent form</p>
+                        </div>
+                    </div>
+                    <div class="portfolio-item glass-card">
+                        <div class="portfolio-img">
+                            <img src="images/p2.png" alt="Project 2">
+                            <div class="portfolio-overlay">
+                                <a href="project2.html" class="btn btn-primary btn-sm">View Project</a>
+                            </div>
+                        </div>
+                        <div class="portfolio-info">
+                            <h3>Landing Page</h3>
+                            <p>WordPress / Elementor </p>
+                            <p></p>
+                        </div>
+                    </div>
+                    <div class="portfolio-item glass-card">
+                        <div class="portfolio-img">
+                            <img src="images/p3.png" alt="Project 3">
+                            <div class="portfolio-overlay">
+                                <a href="project3.html" class="btn btn-primary btn-sm">View Project</a>
+                            </div>
+                        </div>
+                        <div class="portfolio-info">
+                            <h3>Blog Site</h3>
+                            <p>WordPress / Newspaper Theme</p>
+                        </div>
+                    </div>
+                    <div class="portfolio-item glass-card">
+                        <div class="portfolio-img">
+                            <img src="images/p4.png" alt="Project 4">
+                            <div class="portfolio-overlay">
+                                <a href="project4.html" class="btn btn-primary btn-sm">View Project</a>
+                            </div>
+                        </div>
+                        <div class="portfolio-info">
+                            <h3>"Find the Apple" – The Ultimate Chaos Game</h3>
+                            <p>HTML / CSS / JS / Antigravity</p>
+                        </div>
+                    </div>
+                    <div class="portfolio-item glass-card">
+                        <div class="portfolio-img">
+                            <img src="images/p5.png" alt="Project 5">
+                            <div class="portfolio-overlay">
+                                <a href="project5.html" class="btn btn-primary btn-sm">View Project</a>
+                            </div>
+                        </div>
+                        <div class="portfolio-info">
+                            <h3>Snake Game</h3>
+                            <p>HTML / CSS / JS / Antigravity</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Get In Touch</h2>
+                    <div class="divider"></div>
+                </div>
+                <div class="contact-content">
+                    <div class="contact-info glass-card">
+                        <h3>Let's talk about your next project!</h3>
+                        <p>I'm always open to discussing new projects, creative ideas, or opportunities to be part of
+                            your vision.</p>
+
+                        <div class="contact-details">
+                            <div class="contact-item">
+                                <div class="icon">📍</div>
+                                <div>
+                                    <h4>Location</h4>
+                                    <p>Colombo,Sri Lanka</p>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <div class="icon">📧</div>
+                                <div>
+                                    <h4>Email</h4>
+                                    <p>ravindi.wijerathna.2002@gmail.com</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <form class="contact-form glass-card">
+                        <div class="form-group">
+                            <input type="text" id="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Ravindi Wijerathna. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" fill="none">
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1200" y2="700" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B1222"/>
+      <stop offset="1" stop-color="#17264B"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="280" y1="160" x2="850" y2="640" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#182642"/>
+      <stop offset="1" stop-color="#111B31"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="360" y1="550" x2="810" y2="350" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#39D8F2"/>
+      <stop offset=".52" stop-color="#6975FF"/>
+      <stop offset="1" stop-color="#BD71FF"/>
+    </linearGradient>
+    <filter id="soft-glow" x="290" y="350" width="590" height="270" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="9"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="700" rx="28" fill="url(#background)"/>
+  <circle cx="1070" cy="68" r="220" fill="#5847C8" fill-opacity=".12"/>
+  <rect x="34" y="34" width="190" height="632" rx="20" fill="#101A30" stroke="#283858"/>
+  <rect x="58" y="58" width="34" height="34" rx="11" fill="url(#accent)"/>
+  <path d="M68 76h14M75 69v14" stroke="white" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="104" y="81" fill="#F6F8FF" font-family="Inter,Arial,sans-serif" font-size="21" font-weight="700">DevPulse</text>
+  <text x="60" y="137" fill="#7788A7" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="600" letter-spacing="1.5">WORKSPACE</text>
+  <rect x="49" y="157" width="160" height="43" rx="11" fill="#25345A"/>
+  <circle cx="71" cy="178" r="6" fill="#4DE0F2"/>
+  <text x="88" y="183" fill="#EAF3FF" font-family="Inter,Arial,sans-serif" font-size="14">Overview</text>
+  <circle cx="71" cy="232" r="6" fill="#657797"/>
+  <text x="88" y="237" fill="#91A0BB" font-family="Inter,Arial,sans-serif" font-size="14">Projects</text>
+  <circle cx="71" cy="286" r="6" fill="#657797"/>
+  <text x="88" y="291" fill="#91A0BB" font-family="Inter,Arial,sans-serif" font-size="14">Sprints</text>
+  <circle cx="71" cy="340" r="6" fill="#657797"/>
+  <text x="88" y="345" fill="#91A0BB" font-family="Inter,Arial,sans-serif" font-size="14">Reports</text>
+  <rect x="57" y="578" width="32" height="32" rx="16" fill="#384A72"/>
+  <text x="101" y="591" fill="#EAF3FF" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="600">Studio team</text>
+  <text x="101" y="608" fill="#8292AF" font-family="Inter,Arial,sans-serif" font-size="11">Pro workspace</text>
+  <text x="260" y="78" fill="#F4F7FF" font-family="Inter,Arial,sans-serif" font-size="27" font-weight="700">Engineering overview</text>
+  <text x="260" y="105" fill="#8C9BB8" font-family="Inter,Arial,sans-serif" font-size="14">Sprint health at a glance</text>
+  <rect x="1002" y="51" width="146" height="42" rx="12" fill="#17243D" stroke="#2B3C5C"/>
+  <circle cx="1025" cy="72" r="5" fill="#43D9B6"/>
+  <text x="1040" y="77" fill="#B8C5DA" font-family="Inter,Arial,sans-serif" font-size="13">This month</text>
+  <g font-family="Inter,Arial,sans-serif">
+    <rect x="260" y="132" width="194" height="112" rx="16" fill="#17243B" stroke="#293B5A"/>
+    <text x="280" y="161" fill="#97A7C2" font-size="13">Active tasks</text>
+    <text x="280" y="205" fill="#F3F6FF" font-size="34" font-weight="700">24</text>
+    <text x="334" y="203" fill="#49D8B8" font-size="12">+12%</text>
+    <rect x="471" y="132" width="194" height="112" rx="16" fill="#17243B" stroke="#293B5A"/>
+    <text x="491" y="161" fill="#97A7C2" font-size="13">Completed</text>
+    <text x="491" y="205" fill="#F3F6FF" font-size="34" font-weight="700">86</text>
+    <text x="545" y="203" fill="#49D8B8" font-size="12">+8.4%</text>
+    <rect x="682" y="132" width="194" height="112" rx="16" fill="#17243B" stroke="#293B5A"/>
+    <text x="702" y="161" fill="#97A7C2" font-size="13">Cycle time</text>
+    <text x="702" y="205" fill="#F3F6FF" font-size="34" font-weight="700">3.2</text>
+    <text x="757" y="203" fill="#AEBBD0" font-size="12">days</text>
+  </g>
+  <rect x="260" y="264" width="616" height="370" rx="18" fill="url(#panel)" stroke="#2A3B5A"/>
+  <text x="285" y="300" fill="#F1F5FF" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="600">Delivery velocity</text>
+  <text x="285" y="322" fill="#8494B1" font-family="Inter,Arial,sans-serif" font-size="12">Story points completed · last 8 sprints</text>
+  <rect x="744" y="283" width="104" height="29" rx="8" fill="#243553"/>
+  <text x="763" y="302" fill="#B9C9E0" font-family="Inter,Arial,sans-serif" font-size="11">All teams</text>
+  <path d="M294 380H842M294 440H842M294 500H842M294 560H842" stroke="#2A3B56" stroke-width="1"/>
+  <path d="M294 580L360 536L426 548L492 470L558 490L624 408L690 430L756 370L842 389" stroke="url(#accent)" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" opacity=".28" filter="url(#soft-glow)"/>
+  <path d="M294 580L360 536L426 548L492 470L558 490L624 408L690 430L756 370L842 389" stroke="url(#accent)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#A3F4FF" stroke="#263958" stroke-width="4">
+    <circle cx="360" cy="536" r="6"/><circle cx="492" cy="470" r="6"/><circle cx="624" cy="408" r="6"/><circle cx="756" cy="370" r="6"/>
+  </g>
+  <g fill="#7889A8" font-family="Inter,Arial,sans-serif" font-size="11">
+    <text x="294" y="607">Sprint 12</text><text x="420" y="607">Sprint 13</text><text x="552" y="607">Sprint 14</text><text x="684" y="607">Sprint 15</text><text x="790" y="607">Sprint 16</text>
+  </g>
+  <rect x="900" y="132" width="250" height="502" rx="18" fill="#17243B" stroke="#293B5A"/>
+  <text x="923" y="166" fill="#F1F5FF" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="600">Recent activity</text>
+  <text x="923" y="190" fill="#8494B1" font-family="Inter,Arial,sans-serif" font-size="12">Today</text>
+  <g font-family="Inter,Arial,sans-serif">
+    <circle cx="936" cy="235" r="14" fill="#253B59"/><text x="930" y="240" fill="#6DE4F0" font-size="10">JR</text>
+    <text x="960" y="232" fill="#DCE6F6" font-size="12" font-weight="600">Jordan merged</text>
+    <text x="960" y="250" fill="#91A0B8" font-size="11">API pagination</text>
+    <text x="960" y="268" fill="#637592" font-size="10">12 minutes ago</text>
+    <path d="M923 290H1127" stroke="#2A3B56"/>
+    <circle cx="936" cy="324" r="14" fill="#342C5D"/><text x="930" y="329" fill="#C5A6FF" font-size="10">AM</text>
+    <text x="960" y="321" fill="#DCE6F6" font-size="12" font-weight="600">Ari updated</text>
+    <text x="960" y="339" fill="#91A0B8" font-size="11">Sprint goals</text>
+    <text x="960" y="357" fill="#637592" font-size="10">48 minutes ago</text>
+    <path d="M923 379H1127" stroke="#2A3B56"/>
+    <circle cx="936" cy="413" r="14" fill="#20434E"/><text x="930" y="418" fill="#81EDC7" font-size="10">SK</text>
+    <text x="960" y="410" fill="#DCE6F6" font-size="12" font-weight="600">Sam closed</text>
+    <text x="960" y="428" fill="#91A0B8" font-size="11">8 issues</text>
+    <text x="960" y="446" fill="#637592" font-size="10">2 hours ago</text>
+  </g>
+  <rect x="922" y="492" width="205" height="112" rx="13" fill="#1D304B"/>
+  <text x="941" y="519" fill="#94A6C3" font-family="Inter,Arial,sans-serif" font-size="12">Sprint completion</text>
+  <text x="941" y="560" fill="#F3F6FF" font-family="Inter,Arial,sans-serif" font-size="30" font-weight="700">78%</text>
+  <rect x="941" y="575" width="166" height="7" rx="4" fill="#34455F"/>
+  <rect x="941" y="575" width="129" height="7" rx="4" fill="url(#accent)"/>
+</svg>

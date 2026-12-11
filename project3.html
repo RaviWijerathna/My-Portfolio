@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog Site</title>
+    <!-- Favicon -->
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%23050508'/><text x='50' y='72' font-family='sans-serif' font-size='70' font-weight='bold' fill='%2300f2fe' text-anchor='middle'>R</text></svg>">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@300;400;600;800&display=swap"
+        rel="stylesheet">
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .project-hero {
+            padding-top: 150px;
+            padding-bottom: 50px;
+            text-align: center;
+        }
+
+        .project-img-main {
+            width: 100%;
+            max-height: 500px;
+            object-fit: cover;
+            border-radius: 20px;
+            margin: 2rem 0;
+            border: 1px solid var(--card-border);
+        }
+
+        .project-details {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 3rem;
+            margin-bottom: 5rem;
+        }
+
+        .project-meta {
+            padding: 2rem;
+        }
+
+        .meta-item {
+            margin-bottom: 1.5rem;
+        }
+
+        .meta-item h4 {
+            color: var(--accent-primary);
+            margin-bottom: 0.5rem;
+        }
+
+        @media (max-width: 768px) {
+            .project-details {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="blob-bg"></div>
+
+    <header class="header scrolled" id="header">
+        <div class="container nav-container">
+            <a href="index.html" class="logo" style="display:flex; align-items:center;"></a>
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="project-hero container">
+            <h1 class="section-title">Blog Site</h1>
+
+
+            <img src="images/p3.png" alt="Creative Agency" class="project-img-main fade-in">
+        </section>
+
+        <section class="container project-details fade-in">
+            <div class="project-description">
+                <h2>Project Overview</h2>
+                <br>
+                <p>A premium content-driven website developed for GEETHA, a unique 9-member acoustic ensemble in Sri
+                    Lanka. The project aims to transition the band’s identity from a traditional acoustic group to an
+                    "Acoustic Orchestra," highlighting their "No-Loop" organic sound and complex musical arrangements.
+                </p>
+                <br>
+                <p>Design & Development Highlights<br><br>
+                    💎 Theme & Framework: Developed using the Newspaper WordPress Theme, utilizing the TagDiv Composer
+                    for
+                    high-end front-end customization.<br><br>
+
+                    🎸 Content Strategy: Structured the site as a professional media hub with sections like "The Soul of
+                    GEETHA," "Acoustic Covers," and "Event Planning Guides."<br><br>
+
+                    🎻 Dynamic UI/UX: Implemented a high-impact hero section featuring the band in a live performance
+                    setting.<br><br>
+
+                    🍃 Custom-designed article layouts that balance text and high-resolution imagery.<br><br>
+
+                    📲 Social media integration (Facebook, X, Pinterest, WhatsApp) for easy content sharing.<br><br>
+
+                    📈 SEO & Engagement: Optimized for search engines with category-based navigation (Music Tips,
+                    LifeStyle, Performance Guides) to drive organic traffic.<br><br>
+
+                    Key Technical Features Demonstrated<br><br>
+                    🧱 Custom Page Building: Expert use of TagDiv blocks to create a non-cluttered, professional
+                    blog/magazine interface.<br><br>
+
+                    ⚡ Multimedia Management: Seamless integration of video content and high-quality photography without
+                    compromising page load speeds.<br><br>
+
+                    ⚖️ Legal & Trust Pages: Complete implementation of professional standards including About Us,
+                    Contact
+                    Us, Privacy Policy, and Terms and Conditions.</p>
+            </div>
+
+            <div class="project-meta glass-card">
+                <div class="meta-item">
+                    <h4>Technologies</h4>
+                    <p>WordPress<br><br>
+                        Newspaper Theme<br><br>
+                        TagDiv Composer<br><br>
+                        Gemini AI<br><br>
+
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Project Media Section -->
+        <section class="container project-media fade-in" style="margin-bottom: 6rem;">
+            <div class="section-header" style="margin-bottom: 3rem;">
+                <h2 class="section-title" style="font-size: 2rem;">Project Gallery</h2>
+                <div class="divider"></div>
+            </div>
+
+            <div
+                style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; margin-bottom: 2rem;">
+                <div class="glass-card" style="padding: 1rem;">
+                    <!-- Project Image 1 -->
+                    <img src="images/p3.png" alt="Gallery Image 1"
+                        style="width: 100%; height: 100%; border-radius: 12px; aspect-ratio: 16/9; object-fit: cover;">
+                </div>
+                <div class="glass-card" style="padding: 1rem;">
+                    <!-- Project Image 2 -->
+                    <img src="images/p.3.2.png" alt="Gallery Image 2"
+                        style="width: 100%; height: 100%; border-radius: 12px; aspect-ratio: 16/9; object-fit: cover;">
+                </div>
+            </div>
+
+            <div class="glass-card" style="padding: 1rem;">
+                <!-- Project Video -->
+                <video controls
+                    style="width: 100%; max-height: 600px; border-radius: 12px; object-fit: cover; background: rgba(0,0,0,0.2);">
+                    <source src="images/p.3.1.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+            </div>
+        </section>
+
+        <!-- Other Projects Section -->
+        <section class="portfolio section" style="padding-top: 0;">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Other Projects</h2>
+                    <div class="divider"></div>
+                </div>
+                <div class="portfolio-grid">
+                    <div class="portfolio-item glass-card">
+                        <div class="portfolio-img">
+                            <img src="images/p1.png" alt="Project 1">
+                            <div class="portfolio-overlay">
+                                <a href="project1.html" class="btn btn-primary btn-sm">View Project</a>
+                            </div>
+                        </div>
+                        <div class="portfolio-info">
+                            <h3>Tourism Web Site</h3>
+                            <p>WordPress / Elementor / Fluent form</p>
+                        </div>
+                    </div>
+                    <div class="portfolio-item glass-card">
+                        <div class="portfolio-img">
+                            <img src="images/p2.png" alt="Project 2">
+                            <div class="portfolio-overlay">
+                                <a href="project2.html" class="btn btn-primary btn-sm">View Project</a>
+                            </div>
+                        </div>
+                        <div class="portfolio-info">
+                            <h3>Landing Page</h3>
+                            <p>WordPress / Elementor</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="container" style="text-align: center; margin-bottom: 5rem;">
+            <a href="index.html#portfolio" class="btn btn-outline">Back to Portfolio</a>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Ravindi Wijerathna. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

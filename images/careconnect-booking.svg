@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="700" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#EAF7FC"/>
+      <stop offset="1" stop-color="#F0F1FF"/>
+    </linearGradient>
+    <linearGradient id="teal" x1="268" y1="130" x2="772" y2="364" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#20AFA8"/>
+      <stop offset="1" stop-color="#438FEA"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="700" rx="28" fill="url(#bg)"/>
+  <circle cx="1110" cy="89" r="180" fill="#8D94F0" fill-opacity=".08"/>
+  <rect x="34" y="34" width="190" height="632" rx="20" fill="#FFFFFF" stroke="#DFEAF0"/>
+  <circle cx="76" cy="78" r="19" fill="#E4F7F6"/>
+  <path d="M70 78C70 73 74 69 79 69C83 69 86 72 86 77C86 84 78 89 78 89C78 89 70 84 70 78Z" fill="#36B8B0"/>
+  <circle cx="78" cy="77" r="2" fill="white"/>
+  <text x="106" y="84" fill="#243C4B" font-family="Inter,Arial,sans-serif" font-size="19" font-weight="700">CareConnect</text>
+  <text x="58" y="139" fill="#9AAAB5" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="600" letter-spacing="1.2">YOUR CARE</text>
+  <rect x="49" y="158" width="160" height="43" rx="11" fill="#E7F7F6"/>
+  <circle cx="72" cy="179" r="6" fill="#3AB7AC"/>
+  <text x="89" y="184" fill="#268D88" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="600">Find a doctor</text>
+  <circle cx="72" cy="233" r="6" fill="#BAC8D1"/>
+  <text x="89" y="238" fill="#758994" font-family="Inter,Arial,sans-serif" font-size="14">Appointments</text>
+  <circle cx="72" cy="287" r="6" fill="#BAC8D1"/>
+  <text x="89" y="292" fill="#758994" font-family="Inter,Arial,sans-serif" font-size="14">Messages</text>
+  <circle cx="72" cy="341" r="6" fill="#BAC8D1"/>
+  <text x="89" y="346" fill="#758994" font-family="Inter,Arial,sans-serif" font-size="14">Health records</text>
+  <circle cx="75" cy="596" r="18" fill="#E7EEF4"/>
+  <text x="103" y="593" fill="#344A58" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="600">Taylor Reed</text>
+  <text x="103" y="610" fill="#8A9AA3" font-family="Inter,Arial,sans-serif" font-size="10">Patient account</text>
+  <text x="260" y="78" fill="#213B4A" font-family="Inter,Arial,sans-serif" font-size="26" font-weight="700">Find the right care for you</text>
+  <text x="260" y="106" fill="#8295A1" font-family="Inter,Arial,sans-serif" font-size="14">Browse trusted providers and book a time that works.</text>
+  <rect x="260" y="130" width="586" height="54" rx="14" fill="#FFFFFF" stroke="#DAE7ED"/>
+  <circle cx="287" cy="157" r="8" stroke="#91A4B0" stroke-width="2"/>
+  <path d="M293 163L299 169" stroke="#91A4B0" stroke-width="2" stroke-linecap="round"/>
+  <text x="314" y="162" fill="#9AAAB3" font-family="Inter,Arial,sans-serif" font-size="13">Doctor, specialty, or clinic</text>
+  <rect x="704" y="139" width="126" height="36" rx="10" fill="url(#teal)"/>
+  <text x="739" y="162" fill="white" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="600">Search</text>
+  <text x="260" y="225" fill="#314A57" font-family="Inter,Arial,sans-serif" font-size="17" font-weight="600">Recommended providers</text>
+  <text x="744" y="225" fill="#329C9B" font-family="Inter,Arial,sans-serif" font-size="12">View all</text>
+  <g font-family="Inter,Arial,sans-serif">
+    <rect x="260" y="246" width="586" height="112" rx="16" fill="#FFFFFF" stroke="#DFE9EE"/>
+    <circle cx="310" cy="302" r="31" fill="#E5F2F9"/>
+    <circle cx="310" cy="292" r="11" fill="#B7C7D5"/><path d="M291 323C293 308 301 304 310 304C319 304 327 308 329 323" fill="#91ACC0"/>
+    <text x="360" y="280" fill="#314A57" font-size="14" font-weight="700">Dr. Maya Chen</text>
+    <text x="360" y="301" fill="#7E929D" font-size="12">Family Medicine · 12 years experience</text>
+    <circle cx="366" cy="327" r="5" fill="#F5BC5C"/><text x="378" y="331" fill="#657C87" font-size="11">4.9</text><text x="410" y="331" fill="#93A2AA" font-size="11">·  1.2 km away</text>
+    <rect x="712" y="285" width="110" height="36" rx="10" fill="#E6F7F5"/><text x="731" y="308" fill="#298F89" font-size="11" font-weight="600">Book visit</text>
+    <rect x="260" y="374" width="586" height="112" rx="16" fill="#FFFFFF" stroke="#DFE9EE"/>
+    <circle cx="310" cy="430" r="31" fill="#F0EAFB"/>
+    <circle cx="310" cy="420" r="11" fill="#C8BBD9"/><path d="M291 451C293 436 301 432 310 432C319 432 327 436 329 451" fill="#A897C4"/>
+    <text x="360" y="408" fill="#314A57" font-size="14" font-weight="700">Dr. Elias Morgan</text>
+    <text x="360" y="429" fill="#7E929D" font-size="12">Cardiology · 9 years experience</text>
+    <circle cx="366" cy="455" r="5" fill="#F5BC5C"/><text x="378" y="459" fill="#657C87" font-size="11">4.8</text><text x="410" y="459" fill="#93A2AA" font-size="11">·  2.4 km away</text>
+    <rect x="712" y="417" width="110" height="36" rx="10" fill="#E6F7F5"/><text x="731" y="440" fill="#298F89" font-size="11" font-weight="600">Book visit</text>
+    <rect x="260" y="502" width="586" height="112" rx="16" fill="#FFFFFF" stroke="#DFE9EE"/>
+    <circle cx="310" cy="558" r="31" fill="#FFF0E8"/>
+    <circle cx="310" cy="548" r="11" fill="#D7C2B3"/><path d="M291 579C293 564 301 560 310 560C319 560 327 564 329 579" fill="#BCA28E"/>
+    <text x="360" y="536" fill="#314A57" font-size="14" font-weight="700">Dr. Sofia Patel</text>
+    <text x="360" y="557" fill="#7E929D" font-size="12">Dermatology · 7 years experience</text>
+    <circle cx="366" cy="583" r="5" fill="#F5BC5C"/><text x="378" y="587" fill="#657C87" font-size="11">4.9</text><text x="410" y="587" fill="#93A2AA" font-size="11">·  3.1 km away</text>
+    <rect x="712" y="549" width="110" height="36" rx="10" fill="#E6F7F5"/><text x="731" y="572" fill="#298F89" font-size="11" font-weight="600">Book visit</text>
+  </g>
+  <rect x="880" y="130" width="270" height="484" rx="18" fill="#FFFFFF" stroke="#DFE9EE"/>
+  <text x="905" y="168" fill="#314A57" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="600">Your next visit</text>
+  <rect x="905" y="190" width="220" height="116" rx="14" fill="#EAF8F7"/>
+  <text x="924" y="220" fill="#328D89" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="600">TUESDAY, JUNE 24</text>
+  <text x="924" y="251" fill="#314A57" font-family="Inter,Arial,sans-serif" font-size="17" font-weight="700">10:30 AM</text>
+  <text x="924" y="277" fill="#718A94" font-family="Inter,Arial,sans-serif" font-size="12">Dr. Maya Chen</text>
+  <text x="905" y="345" fill="#314A57" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="600">Available this week</text>
+  <g font-family="Inter,Arial,sans-serif" text-anchor="middle">
+    <rect x="905" y="364" width="48" height="68" rx="11" fill="#F5F8FA"/><text x="929" y="386" fill="#8B9DA6" font-size="10">MON</text><text x="929" y="411" fill="#435B66" font-size="15" font-weight="600">23</text>
+    <rect x="961" y="364" width="48" height="68" rx="11" fill="url(#teal)"/><text x="985" y="386" fill="#D5FAF4" font-size="10">TUE</text><text x="985" y="411" fill="white" font-size="15" font-weight="600">24</text>
+    <rect x="1017" y="364" width="48" height="68" rx="11" fill="#F5F8FA"/><text x="1041" y="386" fill="#8B9DA6" font-size="10">WED</text><text x="1041" y="411" fill="#435B66" font-size="15" font-weight="600">25</text>
+    <rect x="1073" y="364" width="48" height="68" rx="11" fill="#F5F8FA"/><text x="1097" y="386" fill="#8B9DA6" font-size="10">THU</text><text x="1097" y="411" fill="#435B66" font-size="15" font-weight="600">26</text>
+  </g>
+  <text x="905" y="474" fill="#314A57" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="600">Quick, easy, secure</text>
+  <text x="905" y="499" fill="#8396A0" font-family="Inter,Arial,sans-serif" font-size="11">Manage your visits and get</text>
+  <text x="905" y="517" fill="#8396A0" font-family="Inter,Arial,sans-serif" font-size="11">care reminders in one place.</text>
+  <rect x="905" y="548" width="220" height="39" rx="11" fill="url(#teal)"/>
+  <text x="964" y="573" fill="white" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="600">View appointments</text>
+</svg>

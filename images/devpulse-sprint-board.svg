@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="700" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B1222"/>
+      <stop offset="1" stop-color="#17264B"/>
+    </linearGradient>
+    <linearGradient id="line" x1="270" y1="180" x2="900" y2="620" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#39D8F2"/>
+      <stop offset=".55" stop-color="#6975FF"/>
+      <stop offset="1" stop-color="#BD71FF"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="700" rx="28" fill="url(#bg)"/>
+  <rect x="34" y="34" width="190" height="632" rx="20" fill="#101A30" stroke="#283858"/>
+  <rect x="58" y="58" width="34" height="34" rx="11" fill="url(#line)"/>
+  <path d="M68 76h14M75 69v14" stroke="white" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="104" y="81" fill="#F6F8FF" font-family="Inter,Arial,sans-serif" font-size="21" font-weight="700">DevPulse</text>
+  <rect x="49" y="157" width="160" height="43" rx="11" fill="#25345A"/>
+  <circle cx="71" cy="178" r="6" fill="#4DE0F2"/>
+  <text x="88" y="183" fill="#EAF3FF" font-family="Inter,Arial,sans-serif" font-size="14">Sprint board</text>
+  <text x="260" y="78" fill="#F4F7FF" font-family="Inter,Arial,sans-serif" font-size="27" font-weight="700">Sprint 16</text>
+  <text x="260" y="106" fill="#8C9BB8" font-family="Inter,Arial,sans-serif" font-size="14">Plan, prioritize, and keep work moving</text>
+  <rect x="997" y="51" width="152" height="42" rx="12" fill="#2939C7"/>
+  <text x="1032" y="77" fill="#FFFFFF" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="600">+ Add task</text>
+  <rect x="260" y="136" width="286" height="500" rx="17" fill="#141F35" stroke="#293B5A"/>
+  <rect x="565" y="136" width="286" height="500" rx="17" fill="#141F35" stroke="#293B5A"/>
+  <rect x="870" y="136" width="280" height="500" rx="17" fill="#141F35" stroke="#293B5A"/>
+  <circle cx="285" cy="168" r="5" fill="#8D9AB1"/>
+  <text x="301" y="173" fill="#DFE7F5" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="600">To do</text>
+  <text x="513" y="173" fill="#7D8CA8" font-family="Inter,Arial,sans-serif" font-size="12">4</text>
+  <circle cx="590" cy="168" r="5" fill="#59BDF2"/>
+  <text x="606" y="173" fill="#DFE7F5" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="600">In progress</text>
+  <text x="817" y="173" fill="#7D8CA8" font-family="Inter,Arial,sans-serif" font-size="12">3</text>
+  <circle cx="895" cy="168" r="5" fill="#54D2AE"/>
+  <text x="911" y="173" fill="#DFE7F5" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="600">Done</text>
+  <text x="1115" y="173" fill="#7D8CA8" font-family="Inter,Arial,sans-serif" font-size="12">6</text>
+  <g font-family="Inter,Arial,sans-serif">
+    <rect x="277" y="197" width="252" height="103" rx="12" fill="#1C2A43" stroke="#2B3D5A"/>
+    <rect x="293" y="213" width="53" height="19" rx="9" fill="#2A3860"/><text x="303" y="227" fill="#AEB8FF" font-size="10">DESIGN</text>
+    <text x="293" y="256" fill="#E6EDF8" font-size="13" font-weight="600">Create release notes</text>
+    <text x="293" y="280" fill="#7F90AC" font-size="11">DEV-124 · 3 points</text>
+    <circle cx="501" cy="278" r="12" fill="#314563"/><text x="495" y="282" fill="#D9E7F7" font-size="8">AM</text>
+    <rect x="277" y="314" width="252" height="103" rx="12" fill="#1C2A43" stroke="#2B3D5A"/>
+    <rect x="293" y="330" width="62" height="19" rx="9" fill="#193D46"/><text x="302" y="344" fill="#78E4D1" font-size="10">BACKEND</text>
+    <text x="293" y="373" fill="#E6EDF8" font-size="13" font-weight="600">Audit event tracking</text>
+    <text x="293" y="397" fill="#7F90AC" font-size="11">DEV-131 · 5 points</text>
+    <circle cx="501" cy="395" r="12" fill="#314563"/><text x="495" y="399" fill="#D9E7F7" font-size="8">JR</text>
+    <rect x="277" y="431" width="252" height="103" rx="12" fill="#1C2A43" stroke="#2B3D5A"/>
+    <rect x="293" y="447" width="43" height="19" rx="9" fill="#3B2B4A"/><text x="301" y="461" fill="#D8A5FF" font-size="10">API</text>
+    <text x="293" y="490" fill="#E6EDF8" font-size="13" font-weight="600">Add search endpoint</text>
+    <text x="293" y="514" fill="#7F90AC" font-size="11">DEV-136 · 2 points</text>
+    <rect x="582" y="197" width="252" height="128" rx="12" fill="#1C2A43" stroke="#2B3D5A"/>
+    <rect x="598" y="213" width="54" height="19" rx="9" fill="#2A3860"/><text x="608" y="227" fill="#AEB8FF" font-size="10">FRONTEND</text>
+    <text x="598" y="256" fill="#E6EDF8" font-size="13" font-weight="600">Build activity timeline</text>
+    <text x="598" y="280" fill="#7F90AC" font-size="11">DEV-119 · 5 points</text>
+    <rect x="598" y="297" width="190" height="5" rx="2.5" fill="#32435F"/><rect x="598" y="297" width="126" height="5" rx="2.5" fill="url(#line)"/>
+    <circle cx="806" cy="301" r="12" fill="#314563"/><text x="800" y="305" fill="#D9E7F7" font-size="8">SK</text>
+    <rect x="582" y="339" width="252" height="128" rx="12" fill="#1C2A43" stroke="#2B3D5A"/>
+    <rect x="598" y="355" width="56" height="19" rx="9" fill="#193D46"/><text x="607" y="369" fill="#78E4D1" font-size="10">BACKEND</text>
+    <text x="598" y="398" fill="#E6EDF8" font-size="13" font-weight="600">Improve token refresh</text>
+    <text x="598" y="422" fill="#7F90AC" font-size="11">DEV-122 · 3 points</text>
+    <rect x="598" y="439" width="190" height="5" rx="2.5" fill="#32435F"/><rect x="598" y="439" width="92" height="5" rx="2.5" fill="url(#line)"/>
+    <rect x="887" y="197" width="246" height="103" rx="12" fill="#1C2A43" stroke="#2B3D5A"/>
+    <rect x="903" y="213" width="47" height="19" rx="9" fill="#193D46"/><text x="911" y="227" fill="#78E4D1" font-size="10">QA</text>
+    <text x="903" y="256" fill="#E6EDF8" font-size="13" font-weight="600">Add regression checks</text>
+    <text x="903" y="280" fill="#7F90AC" font-size="11">DEV-107 · 2 points</text>
+    <rect x="887" y="314" width="246" height="103" rx="12" fill="#1C2A43" stroke="#2B3D5A"/>
+    <rect x="903" y="330" width="53" height="19" rx="9" fill="#2A3860"/><text x="912" y="344" fill="#AEB8FF" font-size="10">DESIGN</text>
+    <text x="903" y="373" fill="#E6EDF8" font-size="13" font-weight="600">Refresh empty states</text>
+    <text x="903" y="397" fill="#7F90AC" font-size="11">DEV-110 · 1 point</text>
+  </g>
+</svg>

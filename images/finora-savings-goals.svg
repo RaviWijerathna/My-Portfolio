@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" fill="none">
+  <defs>
+    <linearGradient id="canvas" x1="0" y1="0" x2="1200" y2="700" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F1F7F5"/>
+      <stop offset="1" stop-color="#E9EEFB"/>
+    </linearGradient>
+    <linearGradient id="green" x1="290" y1="170" x2="760" y2="620" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#43C49B"/>
+      <stop offset="1" stop-color="#718EF0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="700" rx="28" fill="url(#canvas)"/>
+  <rect x="34" y="34" width="190" height="632" rx="20" fill="#FFFFFF" stroke="#E4EAE9"/>
+  <circle cx="76" cy="78" r="19" fill="#E4F7F1"/>
+  <path d="M69 83V74L76 69L83 74V83H69Z" stroke="#298E73" stroke-width="2" stroke-linejoin="round"/>
+  <text x="106" y="84" fill="#1D3433" font-family="Inter,Arial,sans-serif" font-size="21" font-weight="700">Finora</text>
+  <rect x="49" y="158" width="160" height="43" rx="11" fill="#EAF7F2"/>
+  <circle cx="72" cy="179" r="6" fill="#34B58C"/>
+  <text x="89" y="184" fill="#277A66" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="600">Savings goals</text>
+  <text x="260" y="78" fill="#1D3433" font-family="Inter,Arial,sans-serif" font-size="27" font-weight="700">Make room for what matters</text>
+  <text x="260" y="106" fill="#82918B" font-family="Inter,Arial,sans-serif" font-size="14">Track progress toward the goals you care about.</text>
+  <rect x="1015" y="51" width="134" height="42" rx="12" fill="#FFFFFF" stroke="#E1E8E5"/>
+  <text x="1035" y="77" fill="#596C65" font-family="Inter,Arial,sans-serif" font-size="13">This year</text>
+  <rect x="260" y="136" width="890" height="148" rx="20" fill="url(#green)"/>
+  <circle cx="1080" cy="170" r="120" fill="#FFFFFF" fill-opacity=".08"/>
+  <text x="294" y="175" fill="#D0F5E9" font-family="Inter,Arial,sans-serif" font-size="13">TOTAL SAVED ACROSS YOUR GOALS</text>
+  <text x="294" y="226" fill="#FFFFFF" font-family="Inter,Arial,sans-serif" font-size="38" font-weight="700">$8,420</text>
+  <text x="294" y="257" fill="#D0F5E9" font-family="Inter,Arial,sans-serif" font-size="13">You are making steady progress — keep it up.</text>
+  <rect x="828" y="187" width="255" height="12" rx="6" fill="#FFFFFF" fill-opacity=".22"/>
+  <rect x="828" y="187" width="171" height="12" rx="6" fill="#FFFFFF"/>
+  <text x="828" y="222" fill="#E5FFF6" font-family="Inter,Arial,sans-serif" font-size="12">Overall progress</text>
+  <text x="1041" y="222" fill="#FFFFFF" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="700">67%</text>
+  <text x="260" y="326" fill="#263B36" font-family="Inter,Arial,sans-serif" font-size="17" font-weight="600">Your goals</text>
+  <rect x="1021" y="305" width="129" height="39" rx="11" fill="#267E69"/>
+  <text x="1045" y="330" fill="#FFFFFF" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="600">+ New goal</text>
+  <g font-family="Inter,Arial,sans-serif">
+    <rect x="260" y="359" width="278" height="238" rx="18" fill="#FFFFFF" stroke="#E4EAE8"/>
+    <circle cx="300" cy="400" r="20" fill="#E8F7F1"/><path d="M292 404L300 394L308 404M294 404V410H306V404" stroke="#35A984" stroke-width="1.8" stroke-linejoin="round"/>
+    <text x="333" y="398" fill="#30463F" font-size="14" font-weight="600">Emergency fund</text>
+    <text x="286" y="452" fill="#9AA7A2" font-size="11">SAVED SO FAR</text>
+    <text x="286" y="481" fill="#273D36" font-size="24" font-weight="700">$4,800</text>
+    <text x="286" y="511" fill="#75847E" font-size="11">of $6,000 goal</text>
+    <rect x="286" y="532" width="225" height="8" rx="4" fill="#EDF1EF"/><rect x="286" y="532" width="180" height="8" rx="4" fill="#43C49B"/>
+    <text x="286" y="567" fill="#329C79" font-size="11" font-weight="600">80% complete</text>
+    <rect x="555" y="359" width="278" height="238" rx="18" fill="#FFFFFF" stroke="#E4EAE8"/>
+    <circle cx="595" cy="400" r="20" fill="#EEF0FC"/><path d="M586 406L595 392L604 406M589 406H601" stroke="#7186E8" stroke-width="1.8" stroke-linejoin="round"/>
+    <text x="628" y="398" fill="#30463F" font-size="14" font-weight="600">New laptop</text>
+    <text x="581" y="452" fill="#9AA7A2" font-size="11">SAVED SO FAR</text>
+    <text x="581" y="481" fill="#273D36" font-size="24" font-weight="700">$1,920</text>
+    <text x="581" y="511" fill="#75847E" font-size="11">of $2,400 goal</text>
+    <rect x="581" y="532" width="225" height="8" rx="4" fill="#EDF1EF"/><rect x="581" y="532" width="180" height="8" rx="4" fill="#718EF0"/>
+    <text x="581" y="567" fill="#667CDE" font-size="11" font-weight="600">80% complete</text>
+    <rect x="850" y="359" width="300" height="238" rx="18" fill="#FFFFFF" stroke="#E4EAE8"/>
+    <circle cx="890" cy="400" r="20" fill="#FFF2E5"/><path d="M880 401L890 393L900 401V408H880V401Z" stroke="#DA9A4A" stroke-width="1.8" stroke-linejoin="round"/>
+    <text x="923" y="398" fill="#30463F" font-size="14" font-weight="600">Weekend trip</text>
+    <text x="876" y="452" fill="#9AA7A2" font-size="11">SAVED SO FAR</text>
+    <text x="876" y="481" fill="#273D36" font-size="24" font-weight="700">$1,700</text>
+    <text x="876" y="511" fill="#75847E" font-size="11">of $3,000 goal</text>
+    <rect x="876" y="532" width="244" height="8" rx="4" fill="#EDF1EF"/><rect x="876" y="532" width="138" height="8" rx="4" fill="#E4AF60"/>
+    <text x="876" y="567" fill="#C68B3C" font-size="11" font-weight="600">57% complete</text>
+  </g>
+  <rect x="260" y="616" width="890" height="42" rx="13" fill="#FFFFFF" stroke="#E4EAE8"/>
+  <circle cx="286" cy="637" r="7" fill="#43C49B"/>
+  <text x="305" y="642" fill="#72817B" font-family="Inter,Arial,sans-serif" font-size="12">Automatic monthly transfer</text>
+  <text x="1008" y="642" fill="#293F37" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="600">$250 / month</text>
+</svg>

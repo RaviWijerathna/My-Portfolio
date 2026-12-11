@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tourism Web Site</title>
+    <!-- Favicon -->
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%23050508'/><text x='50' y='72' font-family='sans-serif' font-size='70' font-weight='bold' fill='%2300f2fe' text-anchor='middle'>R</text></svg>">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@300;400;600;800&display=swap"
+        rel="stylesheet">
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .project-hero {
+            padding-top: 150px;
+            padding-bottom: 50px;
+            text-align: center;
+        }
+
+        .project-img-main {
+            width: 100%;
+            max-height: 500px;
+            object-fit: cover;
+            border-radius: 20px;
+            margin: 2rem 0;
+            border: 1px solid var(--card-border);
+        }
+
+        .project-details {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 3rem;
+            margin-bottom: 5rem;
+        }
+
+        .project-meta {
+            padding: 2rem;
+        }
+
+        .meta-item {
+            margin-bottom: 1.5rem;
+        }
+
+        .meta-item h4 {
+            color: var(--accent-primary);
+            margin-bottom: 0.5rem;
+        }
+
+        @media (max-width: 768px) {
+            .project-details {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="blob-bg"></div>
+
+    <header class="header scrolled" id="header">
+        <div class="container nav-container">
+            <a href="index.html" class="logo" style="display:flex; align-items:center;"></a>
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="project-hero container">
+            <h1 class="section-title">Tourism Web Site</h1>
+
+
+            <img src="images/p1.png" alt="Corporate Website" class="project-img-main fade-in">
+        </section>
+
+        <section class="container project-details fade-in">
+            <div class="project-description">
+                <h2>Project Overview</h2>
+                <br>
+                <p>This project was unique because it doesn't just focus on destinations, but also highlights Food &
+                    Culinary experiences, bringing the best flavors of travel to the forefront. 🍱🍛</p>
+                <br>
+
+                <p>Built with WordPress and Elementor, the site is designed for a seamless user experience, allowing
+                    travelers to explore and book their next adventure effortlessly.</p>
+                <br>
+                <p>Key Features:</p>
+                <br>
+
+                <p>✅ Easy Online Booking – Integrated booking system for quick and hassle-free reservations.</p>
+                <br>
+
+                <p>🌍 Destination & Food Tour Spotlights – Highlighting local culinary experiences and hidden gems.</p>
+                <br>
+
+                <p>📱 Fully Responsive Design – A smooth, high-quality experience on both Mobile & Desktop.</p>
+                <br>
+
+                <p>⚡ Performance Optimized – Fast loading times to keep travelers engaged.</p>
+                <br>
+
+                <p>🗺️ User-friendly Navigation – Intuitive layout for easy exploration.</p>
+            </div>
+
+            <div class="project-meta glass-card">
+                <div class="meta-item">
+                    <h4>Technologies</h4>
+                    <p>WordPress<br><br>
+                        Elementor<br><br>
+                        Fluent Form<br><br>
+                        Gemini AI<br><br>
+
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Project Media Section -->
+        <section class="container project-media fade-in" style="margin-bottom: 6rem;">
+            <div class="section-header" style="margin-bottom: 3rem;">
+                <h2 class="section-title" style="font-size: 2rem;">Project Gallery</h2>
+                <div class="divider"></div>
+            </div>
+
+            <div
+                style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; margin-bottom: 2rem;">
+                <div class="glass-card" style="padding: 1rem;">
+                    <!-- Project Image 1 -->
+                    <img src="images/p1.png" alt="Gallery Image 1"
+                        style="width: 100%; height: 100%; border-radius: 12px; aspect-ratio: 16/9; object-fit: cover;">
+                </div>
+                <div class="glass-card" style="padding: 1rem;">
+                    <!-- Project Image 2 -->
+                    <img src="images/p.1.1.png" alt="Gallery Image 2"
+                        style="width: 100%; height: 100%; border-radius: 12px; aspect-ratio: 16/9; object-fit: cover;">
+                </div>
+            </div>
+
+            <div class="glass-card" style="padding: 1rem;">
+                <!-- Project Video -->
+                <video controls
+                    style="width: 100%; max-height: 600px; border-radius: 12px; object-fit: cover; background: rgba(0,0,0,0.2);">
+                    <source src="images/p.1.2.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+            </div>
+        </section>
+
+        <!-- Other Projects Section -->
+        <section class="portfolio section" style="padding-top: 0;">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Other Projects</h2>
+                    <div class="divider"></div>
+                </div>
+                <div class="portfolio-grid">
+                    <div class="portfolio-item glass-card">
+                        <div class="portfolio-img">
+                            <img src="images/p2.png" alt="Project 2">
+                            <div class="portfolio-overlay">
+                                <a href="project2.html" class="btn btn-primary btn-sm">View Project</a>
+                            </div>
+                        </div>
+                        <div class="portfolio-info">
+                            <h3>Landing Page</h3>
+                            <p>WordPress / Elementor</p>
+                        </div>
+                    </div>
+                    <div class="portfolio-item glass-card">
+                        <div class="portfolio-img">
+                            <img src="images/p3.png" alt="Project 3">
+                            <div class="portfolio-overlay">
+                                <a href="project3.html" class="btn btn-primary btn-sm">View Project</a>
+                            </div>
+                        </div>
+                        <div class="portfolio-info">
+                            <h3>Blog Site</h3>
+                            <p>WordPress / Newspaper Theme</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="container" style="text-align: center; margin-bottom: 5rem;">
+            <a href="index.html#portfolio" class="btn btn-outline">Back to Portfolio</a>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Ravindi Wijerathna. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

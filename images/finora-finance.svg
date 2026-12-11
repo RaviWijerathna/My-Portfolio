@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" fill="none">
+  <defs>
+    <linearGradient id="canvas" x1="0" y1="0" x2="1200" y2="700" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F1F7F5"/>
+      <stop offset="1" stop-color="#E9EEFB"/>
+    </linearGradient>
+    <linearGradient id="balance" x1="274" y1="140" x2="754" y2="364" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#173E3C"/>
+      <stop offset="1" stop-color="#235B58"/>
+    </linearGradient>
+    <linearGradient id="chart" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#44D6B0"/>
+      <stop offset="1" stop-color="#6A8BF5"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="700" rx="28" fill="url(#canvas)"/>
+  <rect x="34" y="34" width="190" height="632" rx="20" fill="#FFFFFF" stroke="#E4EAE9"/>
+  <circle cx="76" cy="78" r="19" fill="#E4F7F1"/>
+  <path d="M69 83V74L76 69L83 74V83H69Z" stroke="#298E73" stroke-width="2" stroke-linejoin="round"/>
+  <text x="106" y="84" fill="#1D3433" font-family="Inter,Arial,sans-serif" font-size="21" font-weight="700">Finora</text>
+  <text x="58" y="139" fill="#9AA9A5" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="600" letter-spacing="1.5">YOUR MONEY</text>
+  <rect x="49" y="158" width="160" height="43" rx="11" fill="#EAF7F2"/>
+  <circle cx="72" cy="179" r="6" fill="#34B58C"/>
+  <text x="89" y="184" fill="#277A66" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="600">Overview</text>
+  <circle cx="72" cy="233" r="6" fill="#BBC8C2"/>
+  <text x="89" y="238" fill="#788982" font-family="Inter,Arial,sans-serif" font-size="14">Transactions</text>
+  <circle cx="72" cy="287" r="6" fill="#BBC8C2"/>
+  <text x="89" y="292" fill="#788982" font-family="Inter,Arial,sans-serif" font-size="14">Budgets</text>
+  <circle cx="72" cy="341" r="6" fill="#BBC8C2"/>
+  <text x="89" y="346" fill="#788982" font-family="Inter,Arial,sans-serif" font-size="14">Goals</text>
+  <circle cx="72" cy="395" r="6" fill="#BBC8C2"/>
+  <text x="89" y="400" fill="#788982" font-family="Inter,Arial,sans-serif" font-size="14">Insights</text>
+  <circle cx="75" cy="596" r="18" fill="#DAEBE5"/>
+  <text x="103" y="593" fill="#334A45" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="600">Alex Morgan</text>
+  <text x="103" y="610" fill="#8D9A95" font-family="Inter,Arial,sans-serif" font-size="10">Personal account</text>
+  <text x="260" y="78" fill="#1D3433" font-family="Inter,Arial,sans-serif" font-size="27" font-weight="700">Good morning, Alex</text>
+  <text x="260" y="106" fill="#82918B" font-family="Inter,Arial,sans-serif" font-size="14">Here is your financial snapshot.</text>
+  <rect x="1010" y="51" width="138" height="42" rx="12" fill="#FFFFFF" stroke="#E1E8E5"/>
+  <text x="1030" y="77" fill="#596C65" font-family="Inter,Arial,sans-serif" font-size="13">June 2025</text>
+  <rect x="260" y="135" width="500" height="230" rx="20" fill="url(#balance)"/>
+  <circle cx="704" cy="171" r="78" fill="#65DDB4" fill-opacity=".08"/>
+  <text x="290" y="176" fill="#B3D8CC" font-family="Inter,Arial,sans-serif" font-size="13">Total balance</text>
+  <text x="290" y="225" fill="#FFFFFF" font-family="Inter,Arial,sans-serif" font-size="38" font-weight="700">$24,680.50</text>
+  <rect x="290" y="247" width="112" height="27" rx="13" fill="#FFFFFF" fill-opacity=".12"/>
+  <path d="M306 260L311 255L316 260M311 255V265" stroke="#8AF0C9" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="325" y="265" fill="#A6F0D4" font-family="Inter,Arial,sans-serif" font-size="11">8.2% this month</text>
+  <path d="M294 329C336 313 353 321 382 302C415 281 442 301 471 278C499 255 522 285 552 260C581 236 607 263 634 237C661 211 688 227 729 198" stroke="#63D7B5" stroke-width="3" stroke-linecap="round"/>
+  <path d="M294 329C336 313 353 321 382 302C415 281 442 301 471 278C499 255 522 285 552 260C581 236 607 263 634 237C661 211 688 227 729 198V345H294Z" fill="#5FD7B2" fill-opacity=".1"/>
+  <rect x="780" y="135" width="370" height="230" rx="20" fill="#FFFFFF" stroke="#E4EAE8"/>
+  <text x="808" y="172" fill="#263B36" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="600">Monthly budget</text>
+  <text x="808" y="196" fill="#94A19C" font-family="Inter,Arial,sans-serif" font-size="12">Spending overview</text>
+  <circle cx="914" cy="278" r="62" stroke="#EAF0ED" stroke-width="15"/>
+  <circle cx="914" cy="278" r="62" stroke="#43C49B" stroke-width="15" stroke-linecap="round" stroke-dasharray="276 390" transform="rotate(-90 914 278)"/>
+  <text x="887" y="276" fill="#263B36" font-family="Inter,Arial,sans-serif" font-size="21" font-weight="700">71%</text>
+  <text x="891" y="295" fill="#94A19C" font-family="Inter,Arial,sans-serif" font-size="10">used</text>
+  <text x="1007" y="249" fill="#83918B" font-family="Inter,Arial,sans-serif" font-size="12">Spent</text>
+  <text x="1007" y="273" fill="#263B36" font-family="Inter,Arial,sans-serif" font-size="19" font-weight="700">$2,840</text>
+  <text x="1007" y="302" fill="#83918B" font-family="Inter,Arial,sans-serif" font-size="12">Remaining</text>
+  <text x="1007" y="326" fill="#263B36" font-family="Inter,Arial,sans-serif" font-size="19" font-weight="700">$1,160</text>
+  <rect x="260" y="386" width="500" height="248" rx="20" fill="#FFFFFF" stroke="#E4EAE8"/>
+  <text x="288" y="423" fill="#263B36" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="600">Spending by category</text>
+  <text x="288" y="446" fill="#94A19C" font-family="Inter,Arial,sans-serif" font-size="12">June breakdown</text>
+  <g font-family="Inter,Arial,sans-serif" font-size="12">
+    <text x="290" y="487" fill="#6F7F78">Housing</text><rect x="388" y="474" width="235" height="10" rx="5" fill="#E9EFEC"/><rect x="388" y="474" width="175" height="10" rx="5" fill="#43C49B"/><text x="650" y="484" fill="#40534C">$1,240</text>
+    <text x="290" y="527" fill="#6F7F78">Food</text><rect x="388" y="514" width="235" height="10" rx="5" fill="#E9EFEC"/><rect x="388" y="514" width="126" height="10" rx="5" fill="#718EF0"/><text x="650" y="524" fill="#40534C">$890</text>
+    <text x="290" y="567" fill="#6F7F78">Transport</text><rect x="388" y="554" width="235" height="10" rx="5" fill="#E9EFEC"/><rect x="388" y="554" width="92" height="10" rx="5" fill="#E3AE62"/><text x="650" y="564" fill="#40534C">$520</text>
+    <text x="290" y="607" fill="#6F7F78">Lifestyle</text><rect x="388" y="594" width="235" height="10" rx="5" fill="#E9EFEC"/><rect x="388" y="594" width="61" height="10" rx="5" fill="#BA88DE"/><text x="650" y="604" fill="#40534C">$340</text>
+  </g>
+  <rect x="780" y="386" width="370" height="248" rx="20" fill="#FFFFFF" stroke="#E4EAE8"/>
+  <text x="808" y="423" fill="#263B36" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="600">Recent activity</text>
+  <g font-family="Inter,Arial,sans-serif">
+    <circle cx="835" cy="473" r="18" fill="#E4F7F1"/><path d="M829 473H841M835 467V479" stroke="#35A984" stroke-width="2" stroke-linecap="round"/>
+    <text x="865" y="470" fill="#41534D" font-size="12" font-weight="600">Grocery market</text><text x="865" y="488" fill="#95A19C" font-size="11">Today · Food</text><text x="1069" y="480" fill="#263B36" font-size="13" font-weight="600">−$64</text>
+    <path d="M808 505H1122" stroke="#EBEFED"/>
+    <circle cx="835" cy="538" r="18" fill="#EEF0FC"/><path d="M830 538H840M835 533V543" stroke="#7186E8" stroke-width="2" stroke-linecap="round"/>
+    <text x="865" y="535" fill="#41534D" font-size="12" font-weight="600">Monthly salary</text><text x="865" y="553" fill="#95A19C" font-size="11">Yesterday · Income</text><text x="1060" y="545" fill="#299C79" font-size="13" font-weight="600">+$3,800</text>
+    <path d="M808 570H1122" stroke="#EBEFED"/>
+    <circle cx="835" cy="603" r="18" fill="#FFF4E4"/><path d="M829 603H841" stroke="#D99B43" stroke-width="2" stroke-linecap="round"/>
+    <text x="865" y="600" fill="#41534D" font-size="12" font-weight="600">Streaming plan</text><text x="865" y="618" fill="#95A19C" font-size="11">Jun 12 · Subscription</text><text x="1068" y="610" fill="#263B36" font-size="13" font-weight="600">−$12</text>
+  </g>
+</svg>
